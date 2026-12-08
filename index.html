@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Plant Identifier AI Plant Care | Android App on Google Play</title>
+  <title>Plant Identifier AI Plant Care | Plant identification and care | Android App on Google Play</title>
   <meta name="description" content="Identify plants and flowers from photos, explore care suggestions and Plant Wiki, and organize your plant collection on Android.">
-  <meta property="og:title" content="Plant Identifier AI Plant Care | Android App on Google Play">
+  <meta property="og:title" content="Plant Identifier AI Plant Care | Plant identification and care | Android App on Google Play">
   <meta property="og:description" content="Identify plants and flowers from photos, explore care suggestions and Plant Wiki, and organize your plant collection on Android.">
   <meta property="og:image" content="https://ai-plantare.vercel.app/assets/img/screenshot-01.webp">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
@@ -13,62 +13,286 @@
   <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Plant Identifier AI Plant Care","operatingSystem":"Android","applicationCategory":"LifestyleApplication"}
   </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I identify a plant from a photo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Take a photo of the plant or flower you want to identify. The app uses image recognition to suggest what it could be. Compare the result with the plant in front of you and use the suggested name to guide further reading."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the app for flowers as well as plants?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Photo identification covers both plants and flowers. You can use it for a flower you notice on a walk or a plant at home, then look up information about the suggested match in Plant Wiki."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if a plant looks unhealthy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The care feature helps you explore possible causes and suggested ways to care for the affected plant. Consider the symptoms you can see and the conditions in which the plant grows before acting on a suggestion."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can I look up in Plant Wiki?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Plant Wiki contains information about plants and flowers. Use it to explore a name suggested by photo identification or to learn about a plant that already interests you, even if you know its name."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can I add to my plant collection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can add photos and notes to each plant in your collection. Use a photo to remember what the plant looked like and a note to record what you noticed or what you tried."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which devices is the app for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Plant Identifier AI Plant Care is an Android app on Google Play. It is designed around taking a photo of a plant or flower and using the result to learn about the plant or explore care suggestions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I request deletion of my data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Email MediaZcloud with the subject “Delete my data.” Include any identifier shown in the app so the support team can locate the information. The Privacy Policy explains how to make a request and when it will be handled."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I contact support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Email media.zclouds@gmail.com to reach MediaZcloud. If you are reporting a problem, include the app name and the feature you were using so the support team can understand where you encountered the issue."
+          }
+        }
+      ]
+    }
+  </script>
 </head>
-<body>
-  <header class="site-header">
+<body id="top">
+  <header class="site-header home-header">
     <div class="wrap bar">
-      <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="34" height="34">Plant Identifier AI Plant Care</a>
-      <nav aria-label="Main navigation"><a href="#features">Features</a><a href="#contact">Contact</a></nav>
+      <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="36" height="36">Plant Identifier AI Plant Care</a>
+      <nav aria-label="Main navigation">
+        <a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#faq">FAQ</a><a href="policies.html">Privacy</a>
+      </nav>
     </div>
   </header>
   <main>
-    <section class="hero">
+    <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-inner">
         <div>
           <p class="eyebrow">Android app on Google Play</p>
-          <h1>Plant Identifier<br>AI Plant Care</h1>
-          <p class="intro">Identify plants and flowers from a photo, explore care suggestions, and keep photos and notes for your collection.</p>
-          <a class="button" href="#features">Explore features <span aria-hidden="true">↓</span></a>
+          <h1 id="hero-title">Identify plants from a single photo</h1>
+          <p class="intro">Use Plant Identifier AI Plant Care to find out what’s growing around you, explore care suggestions for plants that look unhealthy, and keep photos and notes for the plants you grow.</p>
+          <a class="button" href="#features">See features <span aria-hidden="true">↓</span></a>
         </div>
-        <img class="hero-art" src="assets/img/screenshot-01.webp" width="280" height="592" alt="Plant care preview highlighting signs of possible plant problems" fetchpriority="high" decoding="async">
+        <div class="hero-visual">
+          <img class="phone hero-primary" src="assets/img/screenshot-01.webp" width="280" height="592" alt="Plant care preview showing a peace lily with signs of possible problems" fetchpriority="high" decoding="async">
+          <img class="phone hero-secondary" src="assets/img/screenshot-05.webp" width="280" height="592" alt="A plant scan with a peace lily result" decoding="async">
+        </div>
       </div>
     </section>
-    <section class="wrap features" id="features" aria-labelledby="features-title">
-      <h2 id="features-title">What you can do</h2>
-      <div class="feature-grid">
-        <article class="feature">
-          <h3>Identify plants from photos</h3>
-          <p>Take a photo of a plant or flower to get a suggested identification.</p>
-          <img src="assets/img/screenshot-05.webp" width="280" height="592" alt="Plant scan with a peace lily identification result" loading="lazy" decoding="async">
-        </article>
-        <article class="feature">
-          <h3>Investigate plant problems</h3>
-          <p>If a plant looks unhealthy, explore possible causes and care suggestions such as insect control or fertilizing.</p>
-          <img src="assets/img/screenshot-02.webp" width="280" height="592" alt="Plant care preview showing insect control and fertilizing suggestions" loading="lazy" decoding="async">
-        </article>
-        <article class="feature">
-          <h3>Manage your plants</h3>
-          <p>Keep your plants together in a collection and add photos and notes to each one.</p>
-          <img src="assets/img/screenshot-04.webp" width="280" height="592" alt="Plant collection with an expanded peace lily card" loading="lazy" decoding="async">
-        </article>
-      </div>
-      <article class="wiki">
-        <h3>Explore Plant Wiki</h3>
-        <p>Browse information about plants and flowers you’ve identified or want to learn more about.</p>
+
+    <section class="wrap highlights" aria-label="App highlights">
+      <article>
+        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9V5h4m8 0h4v4m0 6v4h-4m-8 0H4v-4"/><circle cx="12" cy="12" r="3"/></svg></span>
+        <div><h2>Photo identification</h2><p>Find a suggested name for a plant or flower by taking a photo.</p></div>
+      </article>
+      <article>
+        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 5c-8 0-13 3-13 9a5 5 0 0 0 5 5c6 0 9-5 8-14ZM5 20l8-8"/></svg></span>
+        <div><h2>Plant care guidance</h2><p>Explore what could be affecting an unhealthy plant and review suggestions for its care.</p></div>
+      </article>
+      <article>
+        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8m-8 4h8m-8 4h4"/></svg></span>
+        <div><h2>Personal collection</h2><p>Keep photos and notes together for each plant you choose to add to your collection.</p></div>
       </article>
     </section>
-    <section class="wrap contact" id="contact">
-      <div>
-        <h2>Contact</h2>
-        <p>App support from MediaZcloud</p>
+
+    <section class="section surface">
+      <div class="wrap split">
+        <h2>Get to know the plants around you</h2>
+        <div class="copy">
+          <p>A flower you notice on a walk and a houseplant with changing leaves can prompt very different questions. Plant Identifier AI Plant Care gives you a place to start with both. Use identification to put a possible name to what you see, turn to Plant Wiki to learn about plants and flowers, and keep a collection for the plants you want to follow over time.</p>
+          <ul class="clean-list">
+            <li>Start with a photo when you don’t know a plant’s name.</li>
+            <li>Look up plant and flower information as questions come up.</li>
+            <li>Record your own observations in your collection.</li>
+          </ul>
+        </div>
       </div>
-      <a href="mailto:media.zclouds@gmail.com">media.zclouds@gmail.com</a>
+    </section>
+
+    <section class="section wrap" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">Identify, care for, and collect plants</h2>
+      <p class="section-intro">See what you can do with a photo and where to go from the result.</p>
+      <div class="feature-list">
+        <article class="feature">
+          <div class="copy">
+            <p class="eyebrow">Photo identification</p>
+            <h3>Find a name for what you see</h3>
+            <p>Take a photo when you come across a plant or flower you’re curious about. The app uses image recognition to suggest an identification from that image. A suggested name gives you something specific to look up, whether you’re comparing an unfamiliar plant in your garden or trying to remember a flower you spotted outdoors.</p>
+            <ul class="clean-list">
+              <li>Photograph the plant or flower you want to identify.</li>
+              <li>Review the suggested plant name.</li>
+              <li>Use the result as a starting point for further reading.</li>
+            </ul>
+          </div>
+          <div class="feature-art"><img class="phone" src="assets/img/screenshot-05.webp" width="280" height="592" alt="A plant scan with a peace lily result" loading="lazy" decoding="async"></div>
+        </article>
+        <article class="feature">
+          <div class="copy">
+            <p class="eyebrow">Plant care guidance</p>
+            <h3>Explore why a plant looks unwell</h3>
+            <p>When a plant starts to look unhealthy, it can be hard to tell which details matter. The care feature helps you consider what may be causing the problem and offers suggestions for caring for the affected plant. Use the suggestions alongside what you observe about the plant and the conditions in which it grows.</p>
+            <ul class="clean-list">
+              <li>Explore possible causes of visible plant problems.</li>
+              <li>Review treatment and care suggestions.</li>
+              <li>Compare suggested actions with the symptoms you see.</li>
+            </ul>
+          </div>
+          <div class="feature-art"><img class="phone" src="assets/img/screenshot-04.webp" width="280" height="592" alt="Plant care preview showing insect control and fertilizing suggestions" loading="lazy" decoding="async"></div>
+        </article>
+        <article class="feature">
+          <div class="copy">
+            <p class="eyebrow">Plant collection</p>
+            <h3>Keep track of the plants you grow</h3>
+            <p>Bring your plants into one collection and give each plant its own photos and notes. A photo helps you remember how a plant looked when you added it. Notes give you room to describe what you noticed or what changed, so you have your own observations to read the next time you check on it.</p>
+            <ul class="clean-list">
+              <li>Add the plants you want to keep track of.</li>
+              <li>Keep photos with the relevant plant.</li>
+              <li>Add notes about changes you observe.</li>
+            </ul>
+          </div>
+          <div class="feature-art"><img class="phone" src="assets/img/screenshot-02.webp" width="280" height="592" alt="A plant collection with an expanded peace lily card" loading="lazy" decoding="async"></div>
+        </article>
+      </div>
+      <aside class="wiki copy">
+        <h3>Explore Plant Wiki</h3>
+        <p>Look up information about plants and flowers. Use Plant Wiki to follow up on a photo identification or browse a plant you already know.</p>
+      </aside>
+    </section>
+
+    <section class="section surface" id="how-it-works" aria-labelledby="steps-title">
+      <div class="wrap">
+        <h2 id="steps-title">From photo to plant name</h2>
+        <p class="section-intro">Start with the plant or flower you want to identify.</p>
+        <ol class="cards steps">
+          <li><h3>Open the Android app</h3><p>Have the plant or flower nearby, then open Plant Identifier AI Plant Care when you’re ready to take a closer look at it.</p></li>
+          <li><h3>Take a photo</h3><p>Frame the plant or flower you’re curious about and take a picture. The app uses the image to work out a possible match.</p></li>
+          <li><h3>Review the suggestion</h3><p>Compare the suggested identification with what you can see. Use the plant name to learn more in Plant Wiki and follow up on your questions.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="audience-title">
+      <h2 id="audience-title">For the plants you see and grow</h2>
+      <div class="cards audience">
+        <article><h3>Houseplant owners</h3><p>Keep a record of the plants you live with. Add a photo for each one and write notes about changes you notice or the care you tried.</p></article>
+        <article><h3>Home gardeners</h3><p>Explore possible reasons a plant in your garden looks unhealthy. Use the care suggestions to decide which conditions and symptoms are worth taking a closer look at.</p></article>
+        <article><h3>Curious outdoors</h3><p>When a flower catches your eye, take a photo to get a suggested name. Use it to learn more about the plants you see on everyday walks.</p></article>
+      </div>
+    </section>
+
+    <section class="section gallery-section" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <h2 id="gallery-title">A look inside the app</h2>
+        <p class="section-intro">See identification, care guidance, and the plant collection.</p>
+        <div class="gallery" tabindex="0" role="region" aria-label="Scrollable app preview gallery">
+          <figure><img src="assets/img/screenshot-05.webp" width="280" height="592" alt="Peace lily identification result" loading="lazy" decoding="async"><figcaption>Photo identification result</figcaption></figure>
+          <figure><img src="assets/img/screenshot-01.webp" width="280" height="592" alt="Callouts showing possible plant problems" loading="lazy" decoding="async"><figcaption>Signs of plant problems</figcaption></figure>
+          <figure><img src="assets/img/screenshot-04.webp" width="280" height="592" alt="Care suggestions beside a peace lily" loading="lazy" decoding="async"><figcaption>Suggested plant care actions</figcaption></figure>
+          <figure><img src="assets/img/screenshot-02.webp" width="280" height="592" alt="A collection of houseplants" loading="lazy" decoding="async"><figcaption>Personal plant collection</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap split" aria-labelledby="privacy-title">
+      <h2 id="privacy-title">Privacy and control</h2>
+      <div class="copy">
+        <ul class="clean-list">
+          <li>Submitted photos are used to provide the result you requested and are automatically deleted within seven days.</li>
+          <li>MediaZcloud does not sell your personal information or use your photos or results to train AI models.</li>
+          <li>You can ask to access, correct, or delete your personal information by email.</li>
+        </ul>
+        <a href="policies.html">Read the Privacy Policy</a>
+      </div>
+    </section>
+
+    <section class="section surface" id="faq" aria-labelledby="faq-title">
+      <div class="wrap split">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <div class="questions">
+        <details>
+          <summary>How do I identify a plant from a photo?</summary>
+          <p>Take a photo of the plant or flower you want to identify. The app uses image recognition to suggest what it could be. Compare the result with the plant in front of you and use the suggested name to guide further reading.</p>
+        </details>
+        <details>
+          <summary>Can I use the app for flowers as well as plants?</summary>
+          <p>Yes. Photo identification covers both plants and flowers. You can use it for a flower you notice on a walk or a plant at home, then look up information about the suggested match in Plant Wiki.</p>
+        </details>
+        <details>
+          <summary>What if a plant looks unhealthy?</summary>
+          <p>The care feature helps you explore possible causes and suggested ways to care for the affected plant. Consider the symptoms you can see and the conditions in which the plant grows before acting on a suggestion.</p>
+        </details>
+        <details>
+          <summary>What can I look up in Plant Wiki?</summary>
+          <p>Plant Wiki contains information about plants and flowers. Use it to explore a name suggested by photo identification or to learn about a plant that already interests you, even if you know its name.</p>
+        </details>
+        <details>
+          <summary>What can I add to my plant collection?</summary>
+          <p>You can add photos and notes to each plant in your collection. Use a photo to remember what the plant looked like and a note to record what you noticed or what you tried.</p>
+        </details>
+        <details>
+          <summary>Which devices is the app for?</summary>
+          <p>Plant Identifier AI Plant Care is an Android app on Google Play. It is designed around taking a photo of a plant or flower and using the result to learn about the plant or explore care suggestions.</p>
+        </details>
+        <details>
+          <summary>How do I request deletion of my data?</summary>
+          <p>Email MediaZcloud with the subject “Delete my data.” Include any identifier shown in the app so the support team can locate the information. The Privacy Policy explains how to make a request and when it will be handled. <a href="policies.html#delete-data">Read the deletion instructions</a>.</p>
+        </details>
+        <details>
+          <summary>How do I contact support?</summary>
+          <p>Email media.zclouds@gmail.com to reach MediaZcloud. If you are reporting a problem, include the app name and the feature you were using so the support team can understand where you encountered the issue. <a href="mailto:media.zclouds@gmail.com">Email support</a>.</p>
+        </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="wrap closing-inner">
+        <img src="assets/icon.svg" width="64" height="64" alt="" loading="lazy" decoding="async">
+        <div><h2 id="closing-title">Get to know your next plant</h2><p>Plant Identifier AI Plant Care for Android on Google Play.</p></div>
+      </div>
     </section>
   </main>
-  <footer class="site-footer">
-    <div class="wrap bar">
-      <p>© 2026 MediaZcloud</p>
-      <nav aria-label="Footer navigation"><a href="index.html" aria-current="page">Home</a><a href="policies.html">Privacy Policy</a><a href="terms.html">Terms</a></nav>
+  <footer class="site-footer" id="contact">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="index.html" aria-current="page"><img src="assets/icon.svg" alt="" width="36" height="36">Plant Identifier AI Plant Care</a>
+        <p>Identify plants and flowers with a photo.</p>
+      </div>
+      <nav aria-label="Explore"><a href="index.html">Home</a><a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#faq">FAQ</a></nav>
+      <nav aria-label="Legal"><a href="policies.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="policies.html#delete-data">Delete your data</a></nav>
+      <div><p><strong>Contact</strong></p><a href="mailto:media.zclouds@gmail.com">media.zclouds@gmail.com</a></div>
+      <p class="copyright">© 2026 MediaZcloud</p>
     </div>
   </footer>
 </body>
