@@ -1,12 +1,12 @@
 {
-  "appName": "Tree Scan",
-  "tagline": "",
-  "description": "",
+  "appName": "Plant Identifier AI Plant Care",
+  "tagline": "Plant Identifier AI Plant Care",
+  "description": "Plant ID is a powerful plant identification app that helps you identify plants and flowers simply by taking a photo of them. With its advanced image recognition technology, the app can accurately identify over 1 million plant species in seconds. Whether you're a seasoned gardener or just someone who enjoys the beauty of nature, Plant ID is the perfect tool to help you learn about the plants and flowers around you.\n\nKey Features:\n\nInstant plant identification: Take a photo of any plant or flower and Plant ID will quickly and accurately identify it.\n\nPlant disease diagnosis and treatment: If your plant is looking sick, Plant ID can help you diagnose the problem and provide treatment recommendations.\n\nAccurate and fast identification: Plant ID uses state-of-the-art machine learning algorithms to ensure accurate and fast identification results.\n\nPlant Wiki: Learn more about plants and flowers with Plant Wiki, a comprehensive database of plant information.\n\nPlant collection management: Manage your plant collection with ease by adding photos and notes to each plant.",
   "features": [
-    "Identify plants",
-    "Explore plant care",
-    "Ask a plant question",
-    "Manage your plants"
+    "Identify plants from photos",
+    "Investigate plant problems",
+    "Manage your plants",
+    "Explore Plant Wiki"
   ],
   "languages": [
     "en"
@@ -27,23 +27,18 @@
   "packageName": null,
   "store": "Google Play",
   "platform": "android",
-  "siteUrl": null,
-  "hosting": null,
+  "siteUrl": "https://ai-plantare.vercel.app",
+  "hosting": "vercel",
   "images": [
     {
       "file": "assets/img/screenshot-01.webp",
       "source": "pm-attachment",
-      "feature": "Explore plant care (hero)"
+      "feature": "Investigate plant problems (hero)"
     },
     {
       "file": "assets/img/screenshot-02.webp",
       "source": "pm-attachment",
-      "feature": "Explore plant care"
-    },
-    {
-      "file": "assets/img/screenshot-03.webp",
-      "source": "pm-attachment",
-      "feature": "Ask a plant question"
+      "feature": "Investigate plant problems"
     },
     {
       "file": "assets/img/screenshot-04.webp",
@@ -53,7 +48,7 @@
     {
       "file": "assets/img/screenshot-05.webp",
       "source": "pm-attachment",
-      "feature": "Identify plants"
+      "feature": "Identify plants from photos"
     }
   ]
 }
