@@ -1,0 +1,59 @@
+{
+  "appName": "Tree Scan",
+  "tagline": "",
+  "description": "",
+  "features": [
+    "Identify plants",
+    "Explore plant care",
+    "Ask a plant question",
+    "Manage your plants"
+  ],
+  "languages": [
+    "en"
+  ],
+  "companyName": "MediaZcloud",
+  "companyAddress": "",
+  "contactEmail": "media.zclouds@gmail.com",
+  "dataCollected": "",
+  "thirdParties": [],
+  "noThirdParties": false,
+  "childrenDirected": false,
+  "hasSubscription": false,
+  "effectiveDate": "",
+  "accentColor": "",
+  "figmaUrl": "",
+  "extraNotes": "",
+  "storeUrl": null,
+  "packageName": null,
+  "store": "Google Play",
+  "platform": "android",
+  "siteUrl": null,
+  "hosting": null,
+  "images": [
+    {
+      "file": "assets/img/screenshot-01.webp",
+      "source": "pm-attachment",
+      "feature": "Explore plant care (hero)"
+    },
+    {
+      "file": "assets/img/screenshot-02.webp",
+      "source": "pm-attachment",
+      "feature": "Explore plant care"
+    },
+    {
+      "file": "assets/img/screenshot-03.webp",
+      "source": "pm-attachment",
+      "feature": "Ask a plant question"
+    },
+    {
+      "file": "assets/img/screenshot-04.webp",
+      "source": "pm-attachment",
+      "feature": "Manage your plants"
+    },
+    {
+      "file": "assets/img/screenshot-05.webp",
+      "source": "pm-attachment",
+      "feature": "Identify plants"
+    }
+  ]
+}
